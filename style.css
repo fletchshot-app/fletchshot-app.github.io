@@ -318,6 +318,11 @@ section > .wrap > p, .prose p { margin-top: 18px; color: var(--muted); max-width
   flex-basis: 100%; padding: 10px 14px; border-radius: 8px;
   background: var(--pink-soft); color: var(--ink); font-size: 0.95rem; font-weight: 700;
 }
+/* 同じ1行をヒーローのストアのボタンの上にも出す。hidden を消さないよう :not([hidden]) で display を付ける */
+.hero-sale:not([hidden]) {
+  display: table; margin-bottom: 14px; padding: 8px 14px; border-radius: 8px;
+  background: var(--pink-soft); color: var(--ink); font-size: 0.95rem; font-weight: 700;
+}
 .deal .price { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.02em; }
 .deal .price small { font-size: 0.95rem; font-weight: 500; color: var(--muted); margin-left: 6px; }
 .deal ul { list-style: none; font-size: 0.9rem; color: var(--muted); }
