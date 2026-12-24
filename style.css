@@ -6,7 +6,7 @@
 :root {
   --bg: #f6f6f8;
   --ink: #17161b;
-  --muted: #5f5a66;
+  --muted: #35323b;
   --card: #ffffff;
   --line: #e4e1e9;
   --pink: #ff2e6c;
@@ -38,7 +38,7 @@
 :root[data-theme="light"] {
   --bg: #f6f6f8;
   --ink: #17161b;
-  --muted: #5f5a66;
+  --muted: #35323b;
   --card: #ffffff;
   --line: #e4e1e9;
   --pink: #ff2e6c;
