@@ -17,7 +17,7 @@
   :root {
     --bg: #14121a;
     --ink: #f3f0f6;
-    --muted: #a49bae;
+    --muted: #c9c2d1;
     --card: #1d1a24;
     --line: #2c2836;
     --pink: #ff5c8c;
@@ -28,7 +28,7 @@
 :root[data-theme="dark"] {
   --bg: #14121a;
   --ink: #f3f0f6;
-  --muted: #a49bae;
+  --muted: #c9c2d1;
   --card: #1d1a24;
   --line: #2c2836;
   --pink: #ff5c8c;
